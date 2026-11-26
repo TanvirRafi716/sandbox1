@@ -5,6 +5,6 @@ Sandbox repository for testing GitHub features and achievements
 
 - Added second documentation note (PR #2)
 
-- Collaborative update with Rabbyislam728
+- Collaborative update with Rabbyislam728t
 
 - YOLO PR merged without waiting for reviewfrr

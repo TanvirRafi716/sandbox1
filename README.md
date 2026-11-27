@@ -7,4 +7,4 @@ Sandbox repository for testing GitHub features and achievements
 
 - Collaborative update with Rabbyislam728t
 
-- YOLO PR merged without waiting for reviewfrr
+- YOLO PR merged without waiting for reviewfrrr
